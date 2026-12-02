@@ -6,14 +6,13 @@ from about.constants import (
     COPYRIGHT_ES,
     GMAIL_ADDRESS,
     GMAIL_URL,
-    LINKEDIN_URL,
     GITHUB_URL,
     INSTAGRAM_URL,
     CV_PDF_ES_PATH,
     CV_PDF_EN_PATH,
     asset_url,
 )
-from about.state import is_spanish, t
+from about.state import t
 
 
 def footer_social_link(label: str, url: str) -> rx.Component:
@@ -49,11 +48,7 @@ def footer_social_link(label: str, url: str) -> rx.Component:
 
 
 def footer() -> rx.Component:
-    cv_href = rx.cond(
-        is_spanish.value,
-        asset_url(CV_PDF_ES_PATH),
-        asset_url(CV_PDF_EN_PATH),
-    )
+    cv_href = t(asset_url(CV_PDF_ES_PATH), asset_url(CV_PDF_EN_PATH))
 
     return rx.el.footer(
         rx.box(

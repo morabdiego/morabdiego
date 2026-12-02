@@ -51,17 +51,6 @@ class Font(Enum):
     MONO = "'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
 
 
-class Size(Enum):
-    SMALL = "0.75em"
-    DEFAULT = "1em"
-    MEDIUM = "1.5em"
-    BIG = "2em"
-    VERY_BIG = "3.5em"
-    LITTLE_HUGE = "10.4em"
-    MID_HUGE = "12em"
-    HUGE = "16em"
-
-
 STYLESHEETS = [
     "https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,500..800;1,500..700&family=JetBrains+Mono:wght@500;600&family=Montserrat:ital,wght@0,400..700;1,400..600&display=swap"
 ]
@@ -105,11 +94,18 @@ GLOBAL_STYLE = {
     },
 }
 
-CARD_STYLE = {
+GLASS_SURFACE = {
     "background": "rgba(251, 250, 243, 0.72)",
+    "backdrop_filter": "blur(12px) saturate(140%)",
+    "-webkit-backdrop-filter": "blur(12px) saturate(140%)",
+    "border": f"1px solid {AltColor.BORDER_STRONG.value}",
+    "box_shadow": "inset 0 1px 0 rgba(255, 255, 255, 0.65)",
+}
+
+CARD_STYLE = {
+    **GLASS_SURFACE,
     "backdrop_filter": "blur(14px) saturate(140%)",
     "-webkit-backdrop-filter": "blur(14px) saturate(140%)",
-    "border": f"1px solid {AltColor.BORDER_STRONG.value}",
     "border_radius": "12px",
     "padding": ["1.35rem", "1.65rem", "2rem"],
     "box_shadow": "inset 0 1px 0 rgba(255, 255, 255, 0.65), 0 4px 16px -4px rgba(30, 30, 30, 0.05)",

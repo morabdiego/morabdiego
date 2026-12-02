@@ -1,11 +1,5 @@
 import reflex as rx
-from about.styles.styles import (
-    Color,
-    AltColor,
-    AltTextColor,
-    Font,
-    CARD_STYLE,
-)
+from about.styles.styles import Color, AltColor, AltTextColor, Font, GLASS_SURFACE
 from about.constants import (
     SOCIAL_LINKS,
     GMAIL_URL,
@@ -16,7 +10,46 @@ from about.constants import (
     asset_url,
 )
 from about.data import PROFILE, HIGHLIGHTS
-from about.state import is_spanish, t
+from about.state import t
+
+
+def _cta_button(
+    icon: str,
+    label_es: str,
+    label_en: str,
+    href,
+    style: dict,
+    hover: dict,
+    external: bool = False,
+) -> rx.Component:
+    link_props = {"target": "_blank", "rel": "noopener noreferrer"} if external else {}
+    return rx.el.a(
+        rx.hstack(
+            rx.icon(icon, size=17),
+            rx.text(
+                t(label_es, label_en),
+                font_family=Font.BODY.value,
+                font_weight="700",
+                font_size="0.86rem",
+                white_space="nowrap",
+            ),
+            spacing="2",
+            align="center",
+        ),
+        href=href,
+        style={
+            "display": "inline-flex",
+            "align_items": "center",
+            "justify_content": "center",
+            "padding": "0.75rem 1.35rem",
+            "border_radius": "10px",
+            "text_decoration": "none",
+            "transition": "all 0.2s ease",
+            **style,
+        },
+        _hover={"transform": "translateY(-1px)", **hover},
+        **link_props,
+    )
 
 
 def social_link_item(
@@ -25,27 +58,19 @@ def social_link_item(
     return rx.hover_card.root(
         rx.hover_card.trigger(
             rx.el.a(
-                rx.image(
-                    src=asset_url(f"/{icon}"),
-                    alt=label,
-                    width="20px",
-                    height="20px",
-                ),
+                rx.image(src=asset_url(f"/{icon}"), alt=label, width="20px", height="20px"),
                 href=url,
                 target="_blank",
                 rel="noopener noreferrer",
                 aria_label=label,
                 style={
+                    **GLASS_SURFACE,
                     "display": "inline-flex",
                     "align_items": "center",
                     "justify_content": "center",
                     "width": "44px",
                     "height": "44px",
                     "border_radius": "12px",
-                    "background": "rgba(251, 250, 243, 0.72)",
-                    "backdrop_filter": "blur(12px) saturate(140%)",
-                    "-webkit-backdrop-filter": "blur(12px) saturate(140%)",
-                    "border": f"1px solid {AltColor.BORDER_STRONG.value}",
                     "box_shadow": "inset 0 1px 0 rgba(255, 255, 255, 0.65), 0 2px 8px rgba(30, 30, 30, 0.05)",
                     "transition": "all 0.2s ease",
                 },
@@ -66,10 +91,10 @@ def social_link_item(
                 font_weight="600",
             ),
             style={
+                **GLASS_SURFACE,
                 "background": "rgba(251, 250, 243, 0.85)",
                 "backdrop_filter": "blur(14px) saturate(140%)",
                 "-webkit-backdrop-filter": "blur(14px) saturate(140%)",
-                "border": f"1px solid {AltColor.BORDER_STRONG.value}",
                 "padding": "0.5rem 0.85rem",
                 "border_radius": "10px",
                 "box_shadow": "0 10px 24px rgba(30, 30, 30, 0.12)",
@@ -106,19 +131,10 @@ def profile_card() -> rx.Component:
             align="center",
             padding="0.35rem 0.85rem",
             border_radius="999px",
-            style={
-                "background": "rgba(251, 250, 243, 0.72)",
-                "backdrop_filter": "blur(12px) saturate(140%)",
-                "-webkit-backdrop-filter": "blur(12px) saturate(140%)",
-                "border": f"1px solid {AltColor.BORDER_STRONG.value}",
-                "box_shadow": "inset 0 1px 0 rgba(255, 255, 255, 0.65)",
-            },
+            style=GLASS_SURFACE,
         ),
         rx.hstack(
-            *[
-                social_link_item(url, icon, label, desc_es, desc_en)
-                for url, icon, label, desc_es, desc_en in SOCIAL_LINKS
-            ],
+            *[social_link_item(*link) for link in SOCIAL_LINKS],
             spacing="3",
             align="center",
             justify="center",
@@ -131,11 +147,7 @@ def profile_card() -> rx.Component:
 
 
 def highlight_card(item: dict) -> rx.Component:
-    metric_text = (
-        t(item["metric"], item["metric_en"])
-        if "metric_en" in item
-        else item["metric"]
-    )
+    metric_text = t(item["metric"], item["metric_en"]) if "metric_en" in item else item["metric"]
     return rx.box(
         rx.vstack(
             rx.text(
@@ -167,33 +179,19 @@ def highlight_card(item: dict) -> rx.Component:
             align="start",
             spacing="1",
         ),
-        style={
-            "padding": "1.25rem 0 0.25rem 0",
-            "border_top": f"2px solid {Color.ACCENT.value}",
-        },
+        style={"padding": "1.25rem 0 0.25rem 0", "border_top": f"2px solid {Color.ACCENT.value}"},
         width="100%",
     )
 
 
 def header() -> rx.Component:
-    cv_href = rx.cond(
-        is_spanish.value,
-        asset_url(CV_PDF_ES_PATH),
-        asset_url(CV_PDF_EN_PATH),
-    )
-
+    cv_href = t(asset_url(CV_PDF_ES_PATH), asset_url(CV_PDF_EN_PATH))
     return rx.vstack(
         rx.flex(
             profile_card(),
             rx.vstack(
-                # Editorial Role Eyebrow
                 rx.hstack(
-                    rx.box(
-                        width="18px",
-                        height="2px",
-                        background=AltTextColor.UNEXPECTED.value,
-                        flex_shrink="0",
-                    ),
+                    rx.box(width="18px", height="2px", background=AltTextColor.UNEXPECTED.value, flex_shrink="0"),
                     rx.text(
                         t(PROFILE["role_es"], PROFILE["role_en"]),
                         font_family=Font.BODY.value,
@@ -206,7 +204,6 @@ def header() -> rx.Component:
                     spacing="2",
                     align="center",
                 ),
-                # Name & Tagline
                 rx.vstack(
                     rx.heading(
                         PROFILE["name"],
@@ -231,7 +228,6 @@ def header() -> rx.Component:
                     align="start",
                     width="100%",
                 ),
-                # Bio Paragraphs (optimal 65ch reading measure)
                 rx.vstack(
                     rx.text(
                         t(PROFILE["bio_p1_es"], PROFILE["bio_p1_en"]),
@@ -255,117 +251,49 @@ def header() -> rx.Component:
                     align="start",
                     width="100%",
                 ),
-                # Action CTA Buttons
                 rx.flex(
-                    rx.el.a(
-                        rx.hstack(
-                            rx.icon("download", size=17),
-                            rx.text(
-                                t("Descargar CV (PDF)", "Download CV (PDF)"),
-                                font_family=Font.BODY.value,
-                                font_weight="700",
-                                font_size="0.86rem",
-                                white_space="nowrap",
-                            ),
-                            spacing="2",
-                            align="center",
-                        ),
-                        href=cv_href,
-                        target="_blank",
-                        rel="noopener noreferrer",
+                    _cta_button(
+                        "download",
+                        "Descargar CV (PDF)",
+                        "Download CV (PDF)",
+                        cv_href,
                         style={
-                            "display": "inline-flex",
-                            "align_items": "center",
-                            "justify_content": "center",
                             "background": Color.BACKGROUND.value,
                             "color": Color.PRIMARY.value,
-                            "padding": "0.75rem 1.35rem",
-                            "border_radius": "10px",
-                            "text_decoration": "none",
                             "border": f"1.5px solid {Color.BACKGROUND.value}",
-                            "transition": "all 0.2s ease",
                         },
-                        _hover={
+                        hover={
                             "background": Color.ACCENT.value,
                             "color": Color.BACKGROUND_DEEP.value,
                             "border_color": Color.ACCENT.value,
-                            "transform": "translateY(-1px)",
                         },
+                        external=True,
                     ),
-                    rx.el.a(
-                        rx.hstack(
-                            rx.icon("briefcase", size=17),
-                            rx.text(
-                                t("Ver experiencia", "View Experience & CV"),
-                                font_family=Font.BODY.value,
-                                font_weight="700",
-                                font_size="0.86rem",
-                                white_space="nowrap",
-                            ),
-                            spacing="2",
-                            align="center",
-                        ),
-                        href="#experience",
-                        style={
-                            "display": "inline-flex",
-                            "align_items": "center",
-                            "justify_content": "center",
-                            "background": "rgba(251, 250, 243, 0.72)",
-                            "backdrop_filter": "blur(12px) saturate(140%)",
-                            "-webkit-backdrop-filter": "blur(12px) saturate(140%)",
-                            "color": AltTextColor.PRIMARY.value,
-                            "padding": "0.75rem 1.35rem",
-                            "border_radius": "10px",
-                            "text_decoration": "none",
-                            "border": f"1px solid {AltColor.BORDER_STRONG.value}",
-                            "box_shadow": "inset 0 1px 0 rgba(255, 255, 255, 0.65)",
-                            "transition": "all 0.2s ease",
-                        },
-                        _hover={
-                            "border_color": Color.ACCENT.value,
-                            "background": "rgba(255, 255, 255, 0.9)",
-                            "transform": "translateY(-1px)",
-                        },
+                    _cta_button(
+                        "briefcase",
+                        "Ver experiencia",
+                        "View Experience & CV",
+                        "#experience",
+                        style={**GLASS_SURFACE, "color": AltTextColor.PRIMARY.value},
+                        hover={"border_color": Color.ACCENT.value, "background": "rgba(255, 255, 255, 0.9)"},
                     ),
-                    rx.el.a(
-                        rx.hstack(
-                            rx.icon("mail", size=17),
-                            rx.text(
-                                t("Contactar", "Contact Me"),
-                                font_family=Font.BODY.value,
-                                font_weight="700",
-                                font_size="0.86rem",
-                                white_space="nowrap",
-                            ),
-                            spacing="2",
-                            align="center",
-                        ),
-                        href=GMAIL_URL,
+                    _cta_button(
+                        "mail",
+                        "Contactar",
+                        "Contact Me",
+                        GMAIL_URL,
                         style={
-                            "display": "inline-flex",
-                            "align_items": "center",
-                            "justify_content": "center",
                             "background": AltColor.ACCENT_SOFT.value,
                             "color": AltTextColor.SECONDARY.value,
                             "padding": "0.75rem 1.25rem",
-                            "border_radius": "10px",
-                            "text_decoration": "none",
                             "border": "1px solid rgba(36, 106, 76, 0.28)",
-                            "transition": "all 0.2s ease",
                         },
-                        _hover={
-                            "background": Color.ACCENT.value,
-                            "color": Color.BACKGROUND_DEEP.value,
-                            "transform": "translateY(-1px)",
-                        },
+                        hover={"background": Color.ACCENT.value, "color": Color.BACKGROUND_DEEP.value},
                     ),
                     spacing="4",
                     wrap="wrap",
                     align="center",
-                    style={
-                        "gap": "1rem",
-                        "paddingTop": "0.6rem",
-                    },
+                    style={"gap": "1rem", "paddingTop": "0.6rem"},
                 ),
                 spacing="4",
                 align="start",
@@ -379,7 +307,6 @@ def header() -> rx.Component:
             width="100%",
             style={"gap": "2.75rem"},
         ),
-        # Key Metrics / Highlights Row
         rx.grid(
             *[highlight_card(item) for item in HIGHLIGHTS],
             columns=rx.breakpoints(initial="1", sm="3", md="3"),
