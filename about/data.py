@@ -560,7 +560,7 @@ PUBLICATIONS = [
             {
                 "label_es": "Código en GitHub",
                 "label_en": "GitHub code",
-                "url": "https://github.com/morabdiego/streamlitlearn",
+                "url": "https://github.com/morabdiego/pobreza-multidimensional-caba",
             },
         ],
         "icon": "bar-chart-3",
