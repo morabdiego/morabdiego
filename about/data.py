@@ -9,11 +9,11 @@ PROFILE = {
     "handle": "@morabdiego",
     "role_es": "Economista · Analista de Datos y Política Fiscal",
     "role_en": "Economist · Data & Fiscal Policy Analyst",
-    "tagline_es": "Analítica fiscal, investigación socioeconómica y econometría aplicada",
-    "tagline_en": "Applied econometrics, tax analytics, and socioeconomic research.",
+    "tagline_es": "Analítica fiscal, análisis de datos, investigación socioeconómica y econometría aplicada",
+    "tagline_en": "Applied econometrics, tax analytics, data analyst and socioeconomic research.",
     "bio_p1_es": (
-        "Economista (UBA) especializado en econometría aplicada"
-        ", analítica fiscal e investigación socioeconómica. Actualmente asesoro a la "
+        "Economista (UBA) especializado en"
+        "analítica fiscal, análisis de datos, investigación socioeconómica y econometría. Actualmente asesoro a la "
         "Dirección Ejecutiva de ARBA en estimación de recaudación subnacional y fiscalización basada en datos; "
         "previamente dirigí relevamientos de alcance nacional en barrios populares."
     ),
@@ -25,12 +25,12 @@ PROFILE = {
         "in slums/informal settlements."
     ),
     "bio_p2_es": (
-        "Trabajo el ciclo completo del dato —captura en campo, pipelines ETL reproducibles, modelado "
-        "econométrico, datos abiertos (Observadata) y tableros para la toma de decisiones— utilizando "
+        "Experiencia en el ciclo completo del dato —captura y calidad del dato, pipelines ETL reproducibles, modelado "
+        "econométrico, datos abiertos (Observadata) y tableros para la toma de decisiones— utilizando herramientas como"
         "Python, Polars, R, SQL y Git."
     ),
     "bio_p2_en": (
-        "I work across the full data cycle —field collection, reproducible ETL pipelines, econometric "
+        "I work across the full data cycle —data collection and quality, reproducible ETL pipelines, econometric "
         "modeling, open science (Observadata), and decision-support dashboards— using Python, Polars, "
         "R, SQL, and Git."
     ),
@@ -41,7 +41,7 @@ HIGHLIGHTS = [
         "metric": "< 5% MAPE",
         "label_es": "Estimación e Inteligencia Fiscal",
         "label_en": "Revenue Forecasting & Tax Analytics",
-        "detail_es": "Modelos SARIMAX en ARBA · +$500M detectados en fiscalización",
+        "detail_es": "Modelos SARIMAX en ARBA · +$500M detectados en cruces de fiscalización",
         "detail_en": "SARIMAX models at ARBA · +ARS 500M identified in audits",
     },
     {
@@ -54,8 +54,8 @@ HIGHLIGHTS = [
     },
     {
         "metric": "Data Lead",
-        "label_es": "Econometría e Ingeniería de Datos",
-        "label_en": "Econometrics & Data Engineering",
+        "label_es": "Ingeniería del dato",
+        "label_en": "Data Engineering",
         "detail_es": "Python · Polars · R · SQL · Series de tiempo · Diferencias en diferencias",
         "detail_en": "Python · Polars · R · SQL · Time series · Difference-in-differences",
     },
@@ -76,31 +76,31 @@ EXPERIENCE = [
         "bullets_es": [
             "Diseñé e implementé en Python modelos econométricos y predictivos (SARIMAX y cointegración) para estimar la recaudación de Ingresos Brutos (IIBB) en todas las jurisdicciones, a partir de datos de COMARB, con MAPE inferior al 5% en todos los casos.",
             "Automaticé la definición de modelos de estimación: el sistema prueba especificaciones (log-log, ratios, variaciones interanuales, dummies transitorias y de nivel) y las refina en 24 iteraciones sucesivas hasta cumplir el criterio de MAPE.",
-            "Desarrollé algoritmos de inteligencia fiscal y cruces masivos de bases sobre cientos de miles de contribuyentes para auditorías automatizadas y fiscalización individualizada del sector agropecuario, identificando $500 millones en impuesto omitido.",
+            "Desarrollé algoritmos de inteligencia fiscal y cruces masivos de bases sobre cientos de miles de contribuyentes para auditorías automatizadas y fiscalización individualizada del sector agropecuario, identificando +$500 millones en impuesto omitido.",
             "Construí pipelines ETL estandarizados que mejoraron la velocidad de procesamiento y la reproducibilidad sobre millones de registros tributarios.",
-            "Formulé el esquema cuantitativo y de incentivos del programa de cumplimiento fiscal ARBA-Puntos y evalué su impacto recaudatorio y sobre el comportamiento de los contribuyentes mediante diferencias en diferencias.",
+            "Formulé el esquema cuantitativo y de incentivos del programa de cumplimiento fiscal ARBA-Puntos y diseñe su evaluación mediante métodos de diferencias en diferencias (DiD).",
         ],
         "bullets_en": [
             "Designed and implemented in Python econometric and predictive models (SARIMAX and cointegration) to forecast Gross Income Tax (IIBB) revenue across all jurisdictions using COMARB data, achieving MAPE below 5% in every case.",
             "Automated model specification: the system tests specifications (log-log, ratios, year-over-year changes, transitory and level dummies) and refines them over 24 successive iterations until the MAPE criterion is met.",
-            "Developed fiscal intelligence algorithms and large-scale database cross-matching over hundreds of thousands of taxpayers for automated audits and targeted enforcement in the agricultural sector, identifying ARS 500 million in unpaid tax.",
+            "Developed fiscal intelligence algorithms and large-scale database cross-matching over hundreds of thousands of taxpayers for automated audits and targeted enforcement in the agricultural sector, identifying +ARS 500 million in unpaid tax.",
             "Built standardized ETL pipelines that improved processing speed and reproducibility across millions of tax records.",
-            "Designed the quantitative and incentive framework of the ARBA-Puntos tax compliance program and assessed its revenue impact and effect on taxpayer behavior using difference-in-differences.",
+            "Designed the quantitative and incentive framework of the ARBA-Puntos tax compliance program, as well as the design for its evaluation using the difference-in-differences (DiD) methodology.",
         ],
         "tags_es": [
             "Python",
-            "Polars",
+            "Fiscalización",
             "SARIMAX",
-            "Cointegración",
-            "Diferencias en Diferencias",
-            "Pipelines ETL",
+            "Tableros de decisión",
+            "DiD",
+            "ETL",
             "Inteligencia Fiscal",
         ],
         "tags_en": [
             "Python",
-            "Polars",
+            "Audit",
             "SARIMAX",
-            "Cointegration",
+            "Decision board",
             "Difference-in-Differences",
             "ETL Pipelines",
             "Fiscal Intelligence",
@@ -118,20 +118,20 @@ EXPERIENCE = [
         "current": True,
         "icon": "bar-chart-3",
         "bullets_es": [
-            "Dirección metodológica de operativos estadísticos de alcance nacional (+20 provincias): diseño muestral, marcos conceptuales e instrumentos en convenio con UNICEF, ACIJ, IIGG-UBA, Fundación Friedrich Ebert, Fundación Rosa Luxemburgo y SAGE Foundation.",
+            "Dirección metodológica de operativos estadísticos de alcance nacional (+20 provincias): diseño muestral, marcos conceptuales e instrumentos en convenio con UNICEF, ACIJ, IIGG-UBA, Fundación Friedrich Ebert, Fundación Rosa Luxemburgo, SAGE Foundation, entre otras.",
             "Principales relevamientos dirigidos (2021–2026): Endeudamiento en barrios populares (2026), Uso del tiempo y trabajo comunitario (2025–2026, adaptación del clasificador ENUT-INDEC y sustento empírico del proyecto de Ley de Salario para Cocineras Comunitarias), Condiciones de vida y servicios públicos (2024–2025 y 2022), Pobreza infantil (2023) y Gestión menstrual (2021).",
-            "Infraestructura de datos y automatización: captura digital con XLSForm/KoboToolbox, desarrollo de librerías en Python sobre la API REST de Kobo para ingesta, validación y limpieza (ETL), y bots de Telegram para auditoría de consistencia y monitoreo territorial en tiempo real.",
+            "Infraestructura de datos y automatización: captura digital con XLSForm/KoboToolbox, desarrollo de librerías en Python sobre la API REST de Kobo para ingesta, validación y limpieza (ETL), y bots para auditoría de consistencia y monitoreo territorial en tiempo real.",
             "Ciencia abierta y divulgación: creación y administración de Observadata (repositorio de microdatos anonimizados y metadatos FAIR en GitHub/Zenodo con DOI), coordinación del sitio web del Observatorio y vocería técnica en medios, conferencias y ámbitos académicos.",
         ],
         "bullets_en": [
-            "Methodological leadership of nationwide survey operations (20+ provinces): sampling design, conceptual frameworks, and instruments in partnership with UNICEF, ACIJ, IIGG-UBA, Friedrich Ebert Foundation, Rosa Luxemburg Foundation, and SAGE Foundation.",
+            "Methodological leadership of nationwide survey operations (20+ provinces): sampling design, conceptual frameworks, and instruments in partnership with UNICEF, ACIJ, IIGG-UBA, Friedrich Ebert Foundation, Rosa Luxemburg Foundation, SAGE Foundation, etc.",
             "Key studies led (2021–2026): Household debt in informal settlements (2026), Time use and community care work (2025–2026, adapting the INDEC ENUT classifier as empirical support for the Community Cooks' Wage Bill), Living and housing conditions (2024–2025 & 2022), Child poverty (2023), and Menstrual health management (2021).",
-            "Data infrastructure and automation: digital data capture with XLSForm/KoboToolbox, custom Python libraries on the Kobo REST API for ingestion, validation, and ETL pipelines, and Telegram bots for real-time fieldwork monitoring and consistency auditing.",
+            "Data infrastructure and automation: digital data capture with XLSForm/KoboToolbox, custom Python libraries on the Kobo REST API for ingestion, validation, and ETL pipelines, and bots for real-time fieldwork monitoring and consistency auditing.",
             "Open science and outreach: created and maintain Observadata (open microdata repository with FAIR metadata on GitHub/Zenodo and DOIs), coordinated the Observatory's official website, and serve as technical spokesperson in media, press conferences, and academic forums.",
         ],
         "tags_es": [
             "Python",
-            "KoboToolbox API",
+            "Responsable de datos",
             "Automatización",
             "Diseño muestral",
             "Observadata (Zenodo / DOI)",
@@ -139,7 +139,7 @@ EXPERIENCE = [
         ],
         "tags_en": [
             "Python",
-            "KoboToolbox API",
+            "Data Lead",
             "Automatization",
             "Survey Sampling",
             "Observadata (Zenodo / DOI)",
@@ -322,18 +322,18 @@ SKILLS = [
         "description_es": "Ecosistema de análisis de alto rendimiento, control de versiones y bases de datos.",
         "description_en": "High-performance analytics ecosystem, version control, and databases.",
         "items_es": [
-            "Python (Polars, pandas, NumPy)",
+            "Python",
             "SciPy · statsmodels · scikit-learn",
-            "PyArrow",
+            "MCP/SKILLS/AGENTS",
             "R (Tidyverse)",
             "SQL",
             "Git / GitHub",
             "Linux / Bash",
         ],
         "items_en": [
-            "Python (Polars, pandas, NumPy)",
+            "Python",
             "SciPy · statsmodels · scikit-learn",
-            "PyArrow",
+            "MCP/SKILLS/AGENTS",
             "R (Tidyverse)",
             "SQL",
             "Git / GitHub",
@@ -341,13 +341,13 @@ SKILLS = [
         ],
     },
     {
-        "category_es": "Econometría y Métodos",
+        "category_es": "Herramientas econométricas y de análisis",
         "category_en": "Econometrics & Methods",
         "icon": "trending-up",
         "description_es": "Modelado econométrico, evaluación de impacto e inteligencia fiscal a gran escala.",
         "description_en": "Econometric modeling, impact evaluation, and large-scale fiscal intelligence.",
         "items_es": [
-            "SARIMAX y Series de Tiempo",
+            "Series de Tiempo",
             "Diferencias en Diferencias (DiD)",
             "Cointegración",
             "Selección Automatizada de Modelos",
@@ -391,13 +391,13 @@ SKILLS = [
         "items_es": [
             "XLSForm (KoboToolbox, ODK, SurveyCTO)",
             "Muestreo Probabilístico y por Cuotas",
-            "Encuestas de Uso del Tiempo (ENUT)",
+            "Gestión de equipos de relevamiento",
             "Auditoría de Calidad de Datos",
         ],
         "items_en": [
             "XLSForm (KoboToolbox, ODK, SurveyCTO)",
             "Probability & Quota Sampling",
-            "Time-Use Surveys (ENUT)",
+            "Management of survey teams",
             "Data Quality Auditing",
         ],
     },
