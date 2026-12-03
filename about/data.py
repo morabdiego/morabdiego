@@ -519,6 +519,26 @@ PYPI_PACKAGES = [
         "github_url": "https://github.com/morabdiego/kobo-api-v2",
         "icon": "terminal",
     },
+    {
+        "name": "xlsform-survey-architect",
+        "registry": "skills.sh",
+        "install_cmd": "npx skills add morabdiego/xlsform-survey-architect",
+        "category_es": "Agent Skill & Toolkit Python · XLSForm",
+        "category_en": "Agent Skill & Python Toolkit · XLSForm",
+        "description_es": (
+            "Skill para agentes IA y toolkit de validación en Python (metodología form-as-code) "
+            "para diseñar, construir, testear y documentar encuestas XLSForm en producción "
+            "(KoboToolbox, ODK, Enketo), con validador estático XPath/pyxform y exportador a Markdown."
+        ),
+        "description_en": (
+            "AI agent skill and Python validation toolkit (form-as-code methodology) for designing, "
+            "building, testing, and documenting production XLSForm surveys (KoboToolbox, ODK, Enketo), "
+            "featuring a static XPath/pyxform validator and human-readable Markdown exporter."
+        ),
+        "registry_url": "https://skills.sh/morabdiego/xlsform-survey-architect/xlsform-survey-architect",
+        "github_url": "https://github.com/morabdiego/xlsform-survey-architect",
+        "icon": "cpu",
+    },
 ]
 
 PUBLICATIONS = [

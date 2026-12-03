@@ -886,8 +886,10 @@ def publication_list_row(item: dict) -> rx.Component:
 
 
 def pypi_package_card(item: dict) -> rx.Component:
+    registry = item.get("registry", "PyPI")
+    registry_url = item.get("registry_url", item.get("pypi_url", ""))
     links = [
-        {"label_es": "Ver en PyPI", "label_en": "View on PyPI", "url": item["pypi_url"]},
+        {"label_es": f"Ver en {registry}", "label_en": f"View on {registry}", "url": registry_url},
         {"label_es": "GitHub", "label_en": "GitHub", "url": item["github_url"]},
     ]
     return rx.box(
@@ -907,7 +909,7 @@ def pypi_package_card(item: dict) -> rx.Component:
                     spacing="2",
                     align="center",
                 ),
-                rx.text("PyPI", font_family=Font.MONO.value, font_size="0.72rem", font_weight="600", color=AltTextColor.UNEXPECTED.value),
+                rx.text(registry, font_family=Font.MONO.value, font_size="0.72rem", font_weight="600", color=AltTextColor.UNEXPECTED.value),
                 justify="between",
                 align="center",
                 width="100%",
@@ -1037,8 +1039,8 @@ def publications_section() -> rx.Component:
         ),
         _subheader_row(
             "package",
-            "Librerías Open-Source en Python (PyPI)",
-            "Open-Source Python Packages (PyPI)",
+            "Software Open-Source: Librerías PyPI y Agent Skills",
+            "Open-Source Software: PyPI Packages & Agent Skills",
             style={"marginTop": "3.25rem", "marginBottom": "1rem"},
         ),
         rx.grid(
