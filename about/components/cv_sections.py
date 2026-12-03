@@ -813,7 +813,7 @@ def publication_list_row(item: dict) -> rx.Component:
     return rx.box(
         rx.flex(
             rx.vstack(
-                rx.text(item["year"], font_family=Font.MONO.value, font_size="0.8rem", font_weight="600", color=AltTextColor.PRIMARY.value),
+                rx.text(t(item["year_es"], item["year_en"]), font_family=Font.MONO.value, font_size="0.8rem", font_weight="600", color=AltTextColor.PRIMARY.value),
                 rx.text(
                     t(item["type_es"], item["type_en"]),
                     font_family=Font.BODY.value,

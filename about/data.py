@@ -10,28 +10,27 @@ PROFILE = {
     "role_es": "Economista · Analista de Datos y Política Fiscal",
     "role_en": "Economist · Data & Fiscal Policy Analyst",
     "tagline_es": "Analítica fiscal, análisis de datos, investigación socioeconómica y econometría aplicada",
-    "tagline_en": "Applied econometrics, tax analytics, data analyst and socioeconomic research.",
+    "tagline_en": "Applied econometrics, tax analytics, data analysis, and socioeconomic research",
     "bio_p1_es": (
-        "Economista (UBA) especializado en"
-        "analítica fiscal, análisis de datos, investigación socioeconómica y econometría. Actualmente asesoro a la "
-        "Dirección Ejecutiva de ARBA en estimación de recaudación subnacional y fiscalización basada en datos; "
-        "previamente dirigí relevamientos de alcance nacional en barrios populares."
+        "Economista (UBA) especializado en analítica fiscal, análisis de datos, investigación socioeconómica, "
+        "econometría aplicada y evaluación de impacto. Asesoramiento a la Dirección Ejecutiva de ARBA en "
+        "estimación de recaudación subnacional y fiscalización basada en datos; experiencia previa en la "
+        "dirección de relevamientos de alcance nacional en barrios populares."
     ),
     "bio_p1_en": (
-        "Economist (University of Buenos Aires) specialized in applied econometrics"
-        ", tax analytics, and socioeconomic research. I currently "
-        "advise the Executive Directorate of ARBA, the Buenos Aires Province tax agency, on subnational "
-        "revenue forecasting and data-driven tax enforcement; previously I led nationwide household surveys "
-        "in slums/informal settlements."
+        "Economist (University of Buenos Aires) specialized in applied econometrics, tax analytics, causal "
+        "inference, and socioeconomic research. Currently advising the Executive Directorate of ARBA, the "
+        "Buenos Aires Province tax agency, on subnational revenue forecasting and data-driven tax enforcement; "
+        "prior leadership of nationwide household surveys in informal settlements."
     ),
     "bio_p2_es": (
-        "Experiencia en el ciclo completo del dato —captura y calidad del dato, pipelines ETL reproducibles, modelado "
-        "econométrico, datos abiertos (Observadata) y tableros para la toma de decisiones— utilizando herramientas como"
+        "Experiencia en el ciclo completo del dato —captura y calidad, pipelines ETL reproducibles, modelado "
+        "econométrico, datos abiertos (Observadata) y tableros para la toma de decisiones— utilizando "
         "Python, Polars, R, SQL y Git."
     ),
     "bio_p2_en": (
-        "I work across the full data cycle —data collection and quality, reproducible ETL pipelines, econometric "
-        "modeling, open science (Observadata), and decision-support dashboards— using Python, Polars, "
+        "Full-cycle data experience — data collection and quality, reproducible ETL pipelines, econometric "
+        "modeling, open science (Observadata), and decision-support dashboards — using Python, Polars, "
         "R, SQL, and Git."
     ),
 }
@@ -74,18 +73,18 @@ EXPERIENCE = [
         "current": True,
         "icon": "landmark",
         "bullets_es": [
-            "Diseñé e implementé en Python modelos econométricos y predictivos (SARIMAX y cointegración) para estimar la recaudación de Ingresos Brutos (IIBB) en todas las jurisdicciones, a partir de datos de COMARB, con MAPE inferior al 5% en todos los casos.",
-            "Automaticé la definición de modelos de estimación: el sistema prueba especificaciones (log-log, ratios, variaciones interanuales, dummies transitorias y de nivel) y las refina en 24 iteraciones sucesivas hasta cumplir el criterio de MAPE.",
-            "Desarrollé algoritmos de inteligencia fiscal y cruces masivos de bases sobre cientos de miles de contribuyentes para auditorías automatizadas y fiscalización individualizada del sector agropecuario, identificando +$500 millones en impuesto omitido.",
-            "Construí pipelines ETL estandarizados que mejoraron la velocidad de procesamiento y la reproducibilidad sobre millones de registros tributarios.",
-            "Formulé el esquema cuantitativo y de incentivos del programa de cumplimiento fiscal ARBA-Puntos y diseñe su evaluación mediante métodos de diferencias en diferencias (DiD).",
+            "Diseño e implementación en Python de modelos econométricos y predictivos (SARIMAX y cointegración) para estimar la recaudación de Ingresos Brutos (IIBB) en todas las jurisdicciones, a partir de datos de COMARB, con MAPE inferior al 5% en todos los casos.",
+            "Automatización de la definición de modelos de estimación: prueba sistemática de especificaciones (log-log, ratios, variaciones interanuales, dummies transitorias y de nivel) y refinamiento en 24 iteraciones sucesivas hasta cumplir el criterio de MAPE.",
+            "Desarrollo de algoritmos de inteligencia fiscal y cruces masivos de bases sobre cientos de miles de contribuyentes para auditorías automatizadas y fiscalización individualizada del sector agropecuario, identificando +$500 millones en impuesto omitido.",
+            "Construcción de pipelines ETL estandarizados en Python/Polars orientados a optimizar la velocidad de procesamiento y la reproducibilidad sobre millones de registros tributarios.",
+            "Formulación del esquema cuantitativo y de incentivos del programa de cumplimiento fiscal ARBA-Puntos y diseño de su evaluación mediante métodos de diferencias en diferencias (DiD).",
         ],
         "bullets_en": [
-            "Designed and implemented in Python econometric and predictive models (SARIMAX and cointegration) to forecast Gross Income Tax (IIBB) revenue across all jurisdictions using COMARB data, achieving MAPE below 5% in every case.",
-            "Automated model specification: the system tests specifications (log-log, ratios, year-over-year changes, transitory and level dummies) and refines them over 24 successive iterations until the MAPE criterion is met.",
+            "Designed and implemented Python econometric and predictive models (SARIMAX and cointegration) to forecast Gross Income Tax (IIBB) revenue across all jurisdictions using COMARB data, achieving MAPE below 5% in every case.",
+            "Automated model specification: systematic testing of specifications (log-log, ratios, year-over-year changes, transitory and level dummies) refined over 24 successive iterations until meeting the MAPE threshold.",
             "Developed fiscal intelligence algorithms and large-scale database cross-matching over hundreds of thousands of taxpayers for automated audits and targeted enforcement in the agricultural sector, identifying +ARS 500 million in unpaid tax.",
-            "Built standardized ETL pipelines that improved processing speed and reproducibility across millions of tax records.",
-            "Designed the quantitative and incentive framework of the ARBA-Puntos tax compliance program, as well as the design for its evaluation using the difference-in-differences (DiD) methodology.",
+            "Built standardized Python/Polars ETL pipelines to improve processing speed and reproducibility across millions of tax records.",
+            "Formulated the quantitative and incentive framework of the ARBA-Puntos tax compliance program and designed its impact evaluation methodology using difference-in-differences (DiD).",
         ],
         "tags_es": [
             "Python",
@@ -100,7 +99,7 @@ EXPERIENCE = [
             "Python",
             "Audit",
             "SARIMAX",
-            "Decision board",
+            "Decision Dashboards",
             "Difference-in-Differences",
             "ETL Pipelines",
             "Fiscal Intelligence",
@@ -110,7 +109,7 @@ EXPERIENCE = [
         "role_es": "Coordinador de Estudios Socioeconómicos y Data Lead",
         "role_en": "Socioeconomic Research Coordinator & Data Lead",
         "organization_es": "A.C. La Poderosa — Observatorio Villero",
-        "organization_en": "A.C. La Poderosa — Socioeconomic Observatory",
+        "organization_en": "A.C. La Poderosa — Observatorio Villero (Socioeconomic Observatory)",
         "location_es": "Ciudad de Buenos Aires, Argentina",
         "location_en": "Buenos Aires, Argentina",
         "period_es": "Ene. 2020 – Presente",
@@ -118,16 +117,16 @@ EXPERIENCE = [
         "current": True,
         "icon": "bar-chart-3",
         "bullets_es": [
-            "Dirección metodológica de operativos estadísticos de alcance nacional (+20 provincias): diseño muestral, marcos conceptuales e instrumentos en convenio con UNICEF, ACIJ, IIGG-UBA, Fundación Friedrich Ebert, Fundación Rosa Luxemburgo, SAGE Foundation, entre otras.",
-            "Principales relevamientos dirigidos (2021–2026): Endeudamiento en barrios populares (2026), Uso del tiempo y trabajo comunitario (2025–2026, adaptación del clasificador ENUT-INDEC y sustento empírico del proyecto de Ley de Salario para Cocineras Comunitarias), Condiciones de vida y servicios públicos (2024–2025 y 2022), Pobreza infantil (2023) y Gestión menstrual (2021).",
-            "Infraestructura de datos y automatización: captura digital con XLSForm/KoboToolbox, desarrollo de librerías en Python sobre la API REST de Kobo para ingesta, validación y limpieza (ETL), y bots para auditoría de consistencia y monitoreo territorial en tiempo real.",
+            "Dirección metodológica de operativos estadísticos de alcance nacional (+20 provincias): diseño muestral, marcos conceptuales e instrumentos en convenio con UNICEF, ACIJ, IIGG-UBA, Fundación Friedrich Ebert, Fundación Rosa Luxemburgo, SAGE Foundation y organismos socios.",
+            "Principales relevamientos dirigidos (2021–2026): Endeudamiento en barrios populares (2026), Uso del tiempo y trabajo comunitario (2025–2026; 1.096 hogares en 71 barrios de 14 provincias, adaptación del clasificador ENUT-INDEC y sustento del proyecto de Ley de Salario para Cocineras Comunitarias), Condiciones de vida y servicios públicos (2024–2025 y 2022; 1.485 hogares y 5.024 personas), Estudio cualitativo sobre pobreza (2023) y Gestión menstrual (2021).",
+            "Infraestructura de datos y automatización: captura digital con XLSForm/KoboToolbox, desarrollo de librerías en Python sobre la API REST de Kobo para ingesta, validación y limpieza (ETL), y bots de Telegram para auditoría de consistencia y monitoreo territorial en tiempo real.",
             "Ciencia abierta y divulgación: creación y administración de Observadata (repositorio de microdatos anonimizados y metadatos FAIR en GitHub/Zenodo con DOI), coordinación del sitio web del Observatorio y vocería técnica en medios, conferencias y ámbitos académicos.",
         ],
         "bullets_en": [
-            "Methodological leadership of nationwide survey operations (20+ provinces): sampling design, conceptual frameworks, and instruments in partnership with UNICEF, ACIJ, IIGG-UBA, Friedrich Ebert Foundation, Rosa Luxemburg Foundation, SAGE Foundation, etc.",
-            "Key studies led (2021–2026): Household debt in informal settlements (2026), Time use and community care work (2025–2026, adapting the INDEC ENUT classifier as empirical support for the Community Cooks' Wage Bill), Living and housing conditions (2024–2025 & 2022), Child poverty (2023), and Menstrual health management (2021).",
-            "Data infrastructure and automation: digital data capture with XLSForm/KoboToolbox, custom Python libraries on the Kobo REST API for ingestion, validation, and ETL pipelines, and bots for real-time fieldwork monitoring and consistency auditing.",
-            "Open science and outreach: created and maintain Observadata (open microdata repository with FAIR metadata on GitHub/Zenodo and DOIs), coordinated the Observatory's official website, and serve as technical spokesperson in media, press conferences, and academic forums.",
+            "Led methodological design of nationwide survey operations (20+ provinces): sampling frames, conceptual frameworks, and instruments in partnership with UNICEF, ACIJ, IIGG-UBA, Friedrich Ebert Foundation, Rosa Luxemburg Foundation, and SAGE Foundation, among other partners.",
+            "Directed flagship studies (2021–2026): Household debt in informal settlements (2026), Time use and community care work (2025–2026; 1,096 households across 71 neighborhoods in 14 provinces, adapting the INDEC ENUT classifier supporting the Community Cooks' Wage Bill), Living and housing conditions (2024–2025 & 2022; 1,485 households and 5,024 residents), Qualitative study on poverty (2023), and Menstrual health management (2021).",
+            "Built data infrastructure and automation: digital capture with XLSForm/KoboToolbox, custom Python libraries on the Kobo REST API for ingestion, validation, and ETL pipelines, and Telegram bots for real-time fieldwork monitoring and consistency auditing.",
+            "Created and maintain Observadata (open microdata repository with FAIR metadata on GitHub/Zenodo and DOIs), coordinated the Observatory's official website, and serve as technical spokesperson in media, press conferences, and academic forums.",
         ],
         "tags_es": [
             "Python",
@@ -140,7 +139,7 @@ EXPERIENCE = [
         "tags_en": [
             "Python",
             "Data Lead",
-            "Automatization",
+            "Automation",
             "Survey Sampling",
             "Observadata (Zenodo / DOI)",
             "DataViz",
@@ -158,10 +157,10 @@ EXPERIENCE = [
         "current": False,
         "icon": "tv",
         "bullets_es": [
-            "Convertí datos complejos sobre barrios populares en segmentos informativos en vivo, con gráficos estáticos y dinámicos para televisión, sosteniendo el rigor estadístico junto al equipo de producción.",
+            "Conversión de datos complejos sobre barrios populares en segmentos informativos en vivo, con gráficos estáticos y dinámicos para televisión, sosteniendo el rigor estadístico junto al equipo de producción.",
         ],
         "bullets_en": [
-            "Turned complex datasets into live TV segments with static and dynamic charts, maintaining statistical rigor in coordination with the production team.",
+            "Translated complex datasets on informal settlements into live TV segments with static and dynamic charts, maintaining statistical rigor in coordination with the production team.",
         ],
         "tags_es": ["Data Storytelling", "DataViz", "Divulgación", "Medios", "Economía"],
         "tags_en": ["Data Storytelling", "DataViz", "Outreach", "Broadcast Media", "Economics"],
@@ -178,8 +177,8 @@ EXPERIENCE = [
         "current": False,
         "icon": "compass",
         "bullets_es": [
-            "Coordiné la logística y ejecución del relevamiento en territorio: cronogramas, metas de cobertura y supervisión de cuadrillas, con rendición de avance a autoridades del Ministerio.",
-            "Seleccioné, capacité y acompañé a más de 30 relevadores, manteniendo controles cruzados de consistencia de datos en campo.",
+            "Coordinación de la logística y ejecución del relevamiento en territorio: cronogramas, metas de cobertura y supervisión de cuadrillas, con rendición de avance a autoridades del Ministerio.",
+            "Selección, capacitación y acompañamiento a más de 30 relevadores, manteniendo controles cruzados de consistencia de datos en campo.",
         ],
         "bullets_en": [
             "Coordinated fieldwork logistics and execution: schedules, coverage targets, and crew supervision, reporting progress to Ministry authorities.",
@@ -322,18 +321,18 @@ SKILLS = [
         "description_es": "Ecosistema de análisis de alto rendimiento, control de versiones y bases de datos.",
         "description_en": "High-performance analytics ecosystem, version control, and databases.",
         "items_es": [
-            "Python",
+            "Python (Polars, pandas, NumPy)",
             "SciPy · statsmodels · scikit-learn",
-            "MCP/SKILLS/AGENTS",
+            "LLM Workflows (MCP, Skills, Agents)",
             "R (Tidyverse)",
             "SQL",
             "Git / GitHub",
             "Linux / Bash",
         ],
         "items_en": [
-            "Python",
+            "Python (Polars, pandas, NumPy)",
             "SciPy · statsmodels · scikit-learn",
-            "MCP/SKILLS/AGENTS",
+            "LLM Workflows (MCP, Skills, Agents)",
             "R (Tidyverse)",
             "SQL",
             "Git / GitHub",
@@ -424,7 +423,7 @@ SKILLS = [
     },
     {
         "category_es": "Datos abiertos e Idiomas",
-        "category_en": "Open data & Languages",
+        "category_en": "Open Data & Languages",
         "icon": "globe",
         "description_es": "Publicación de microdatos bajo estándares internacionales y comunicación técnica.",
         "description_en": "Microdata publication under international standards and technical communication.",
@@ -526,22 +525,23 @@ PUBLICATIONS = [
     {
         "type_es": "DataViz & Storytelling · Monitor Interactivo",
         "type_en": "DataViz & Storytelling · Interactive Monitor",
-        "year": "2026",
+        "year_es": "2026",
+        "year_en": "2026",
         "authors": "Mora Benitez, D.",
         "title_es": "Pobreza multidimensional y pobreza estructural en CABA: Análisis de microdatos de la EAH (2021–2025)",
         "title_en": "Multidimensional and Structural Poverty in Buenos Aires City: EAH Microdata Analysis (2021–2025)",
         "description_es": (
-            "Plataforma en Streamlit basada en mi tesina de grado (FCE-UBA) que disponibiliza mediante DataViz y "
+            "Plataforma en Streamlit basada en tesina de grado (FCE-UBA) que disponibiliza mediante DataViz y "
             "storytelling el análisis y cálculo oficial de pobreza multidimensional (Alkire-Foster: 5 dimensiones y "
             "17 indicadores) sobre los microdatos de la Encuesta Anual de Hogares (EAH – IDECBA, dirección estadística de CABA). "
             "Avanza sobre la nueva base 2025 desagregando villas y barrios populares e integra un monitor interactivo "
             "(2021 y 2025) con múltiples cruces posibles y descarga de tabulados."
         ),
         "description_en": (
-            "Streamlit platform based on my undergraduate thesis (UBA) featuring DataViz and storytelling on the "
+            "Streamlit platform based on undergraduate thesis (UBA) featuring DataViz and storytelling on the "
             "official multidimensional poverty calculation (Alkire-Foster method: 5 dimensions and 17 indicators) "
             "using public microdata from the Annual Household Survey (EAH – IDECBA, Buenos Aires City's official statistical agency). "
-            "Extends the analysis to the new 2025 dataset disaggregating slums/informal settlements and includes an "
+            "Extends the analysis to the new 2025 dataset disaggregating informal settlements and includes an "
             "interactive monitor (2021 & 2025) with multiple cross-tabulations."
         ),
         "venue_es": "Streamlit · Basado en Tesina de Grado (FCE-UBA) con microdatos públicos de IDECBA (EAH 2021 y 2025).",
@@ -569,7 +569,8 @@ PUBLICATIONS = [
     {
         "type_es": "Ciencia Abierta · Datos Abiertos",
         "type_en": "Open Science · Open Data",
-        "year": "2026 · Actualidad",
+        "year_es": "2026 · Actualidad",
+        "year_en": "2026 · Present",
         "authors": "Mora Benitez, D. — Observatorio Villero (La Poderosa)",
         "title_es": "Observadata: Repositorio público de datos abiertos para transformar la realidad",
         "title_en": "Observadata: Open Data Repository to Transform Reality",
@@ -579,12 +580,12 @@ PUBLICATIONS = [
             "alojados en GitHub y respaldados en Zenodo con identificador DOI permanente."
         ),
         "description_en": (
-            "Official open data repository of the Socioeconomic Observatory. Hosts nationwide surveys, "
+            "Official open data repository of Observatorio Villero. Hosts nationwide surveys, "
             "anonymized microdata, record layouts, FAIR-standard metadata, and tabulations on GitHub "
             "backed by Zenodo with permanent DOIs."
         ),
         "venue_es": "GitHub & Zenodo · Observatorio Villero de La Poderosa.",
-        "venue_en": "GitHub & Zenodo · Socioeconomic Observatory of La Poderosa.",
+        "venue_en": "GitHub & Zenodo · Observatorio Villero (La Poderosa).",
         "links": [
             {
                 "label_es": "Repositorio en GitHub",
@@ -603,10 +604,11 @@ PUBLICATIONS = [
     {
         "type_es": "Relevamiento Nacional · Endeudamiento",
         "type_en": "Nationwide Survey · Household Debt",
-        "year": "Oct. 2026",
+        "year_es": "Oct. 2026",
+        "year_en": "Oct. 2026",
         "authors": "Observatorio Villero (La Poderosa) & Fundación Friedrich Ebert (FES)",
         "title_es": "Endeudamiento en barrios populares: circuitos informales y costos no monetarios",
-        "title_en": "Household Debt in slums/informal settlements: Informal Credit Circuits & Non-Monetary Costs",
+        "title_en": "Household Debt in Informal Settlements: Informal Credit Circuits & Non-Monetary Costs",
         "description_es": (
             "Muestreo por cuotas de género y edad a 643 personas endeudadas en 12 barrios populares "
             "de 7 provincias (Buenos Aires, Córdoba, Santa Fe, La Rioja, San Juan, Entre Ríos y Corrientes). "
@@ -614,12 +616,12 @@ PUBLICATIONS = [
             "y sus efectos sobre la salud mental y el bienestar."
         ),
         "description_en": (
-            "Gender- and age-quota survey of 643 indebted residents across 12 slums/informal settlements "
+            "Gender- and age-quota survey of 643 indebted residents across 12 informal settlements "
             "in 7 provinces. Captures informal credit circuits invisible to central bank registries, "
             "interest rates, debt uses, and non-monetary impacts on mental health and well-being."
         ),
         "venue_es": "Observatorio Villero de La Poderosa con apoyo de Fundación Friedrich Ebert (FES).",
-        "venue_en": "Socioeconomic Observatory of La Poderosa supported by Friedrich Ebert Foundation (FES).",
+        "venue_en": "Observatorio Villero (La Poderosa) supported by Friedrich Ebert Foundation (FES).",
         "links": [
             {
                 "label_es": "Descargar informe (PDF)",
@@ -637,15 +639,16 @@ PUBLICATIONS = [
     },
     {
         "type_es": "Encuesta de uso del tiempo",
-        "type_en": "Survey on time use",
-        "year": "2025 – Mar. 2026",
+        "type_en": "Time-Use Survey",
+        "year_es": "2025 – Mar. 2026",
+        "year_en": "2025 – Mar. 2026",
         "authors": "Observatorio Villero (La Poderosa) & SAGE Foundation",
         "title_es": "Encuesta de Uso del Tiempo en Barrios Populares: medición del Trabajo Comunitario de Cuidados",
-        "title_en": "Time-Use Survey in slums/informal settlements: Measuring Community Care Work",
+        "title_en": "Time-Use Survey in Informal Settlements: Measuring Community Care Work",
         "description_es": (
             "Relevamiento a escala nacional en 71 barrios populares de 14 provincias (1.096 hogares y "
             "1.241 trabajadoras/es comunitarios). Adaptó el clasificador de la ENUT-INDEC con diario de "
-            "actividades para cuantificar la triple jornada laboral y dar sustento empírico a la Ley de "
+            "actividades para cuantificar la triple jornada laboral y dar sustento a la Ley de "
             "Salario para las Cocineras Comunitarias."
         ),
         "description_en": (
@@ -654,7 +657,7 @@ PUBLICATIONS = [
             "to measure the triple workday and support the Community Cooks' Wage Bill."
         ),
         "venue_es": "Observatorio Villero de La Poderosa con apoyo de SAGE Foundation.",
-        "venue_en": "Socioeconomic Observatory of La Poderosa supported by SAGE Foundation.",
+        "venue_en": "Observatorio Villero (La Poderosa) supported by SAGE Foundation.",
         "links": [
             {
                 "label_es": "Informe definitivo (PDF)",
@@ -677,11 +680,12 @@ PUBLICATIONS = [
     },
     {
         "type_es": "Condiciones de vida en barrios populares",
-        "type_en": "Living conditions survey",
-        "year": "2024 – Ago. 2025",
+        "type_en": "Living Conditions Survey",
+        "year_es": "Ago. 2025",
+        "year_en": "Aug. 2025",
         "authors": "Observatorio Villero (La Poderosa), ACIJ, IIGG-UBA & Fundación TEMAS",
         "title_es": "Condiciones de vida en barrios populares (2024–2025)",
-        "title_en": "Living Conditions in slums/informal settlements (2024–2025)",
+        "title_en": "Living Conditions in Informal Settlements (2024–2025)",
         "description_es": (
             "Relevamiento de 1.485 hogares y 5.024 personas en 9 barrios populares de 6 provincias "
             "(CABA, Buenos Aires, Córdoba, La Rioja, Corrientes y Tierra del Fuego). Analiza hacinamiento, "
@@ -717,10 +721,11 @@ PUBLICATIONS = [
     {
         "type_es": "Publicación · Políticas de Urbanización",
         "type_en": "Publication · Urbanization Policy",
-        "year": "Abr. 2025",
+        "year_es": "Abr. 2025",
+        "year_en": "Apr. 2025",
         "authors": "Cappa, A., Cejas Marcovecchio, M., Miño, L., & Mora Benitez, D.",
         "title_es": "Avances y desafíos en la urbanización de barrios populares: Políticas públicas para una transformación real (2021–2023)",
-        "title_en": "Advances and Challenges in the Urbanization of slums/informal settlements: Public Policies for Real Transformation (2021–2023)",
+        "title_en": "Advances and Challenges in the Urbanization of Informal Settlements: Public Policies for Real Transformation (2021–2023)",
         "description_es": (
             "Evaluación de la política de integración sociourbana (SISU) y la ejecución del Fondo de "
             "Integración Socio Urbana (FISU), su financiamiento progresivo (Aporte Solidario e impuesto PAIS), "
@@ -732,7 +737,7 @@ PUBLICATIONS = [
             "infrastructure impact, and the role of community cooperatives."
         ),
         "venue_es": "Fundación Friedrich Ebert (FES), OCEPP & Observatorio Villero (La Poderosa).",
-        "venue_en": "Friedrich Ebert Foundation (FES), OCEPP & Socioeconomic Observatory (La Poderosa).",
+        "venue_en": "Friedrich Ebert Foundation (FES), OCEPP & Observatorio Villero (La Poderosa).",
         "links": [
             {
                 "label_es": "Publicación en FES",
@@ -751,10 +756,11 @@ PUBLICATIONS = [
     {
         "type_es": "Estudio Cualitativo · UNICEF",
         "type_en": "Qualitative Study · UNICEF",
-        "year": "Sep. 2023",
+        "year_es": "Sep. 2023",
+        "year_en": "Sep. 2023",
         "authors": "Dávolos, P. — UNICEF Argentina & Observatorio Villero (La Poderosa)",
         "title_es": "La situación de la pobreza en los barrios populares: Estudio cualitativo",
-        "title_en": "The Poverty Situation in slums/informal settlements: A Qualitative Study",
+        "title_en": "The Poverty Situation in Informal Settlements: A Qualitative Study",
         "description_es": (
             "Trabajo de campo en Santa Fe, Entre Ríos, Tucumán y CABA (22 entrevistas en profundidad, "
             "grupos focales y observación participante) sobre estrategias de organización comunitaria, "
@@ -766,7 +772,7 @@ PUBLICATIONS = [
             "precarity, and children's educational trajectories."
         ),
         "venue_es": "UNICEF Argentina & Observatorio Villero de La Poderosa.",
-        "venue_en": "UNICEF Argentina & Socioeconomic Observatory of La Poderosa.",
+        "venue_en": "UNICEF Argentina & Observatorio Villero (La Poderosa).",
         "links": [
             {
                 "label_es": "Ver estudio UNICEF (PDF)",
@@ -785,7 +791,8 @@ PUBLICATIONS = [
     {
         "type_es": "Artículo Publicado",
         "type_en": "Published Article",
-        "year": "Mar. 2023",
+        "year_es": "Mar. 2023",
+        "year_en": "Mar. 2023",
         "authors": "Mora Benitez, D.",
         "title_es": (
             "Relevamiento de condiciones habitacionales en barrios populares: "
@@ -793,7 +800,7 @@ PUBLICATIONS = [
         ),
         "title_en": (
             "Survey on Housing Conditions in Informal Settlements: "
-            "The Role of the Villero Observatory of La Poderosa in the Production of Community Statistics"
+            "The Role of Observatorio Villero (La Poderosa) in the Production of Community Statistics"
         ),
         "description_es": (
             "Sistematización metodológica y analítica de la producción de estadísticas comunitarias sobre "
@@ -824,11 +831,12 @@ PUBLICATIONS = [
     },
     {
         "type_es": "Condiciones habitacionales",
-        "type_en": "Housing conditions survey",
-        "year": "Sep. 2022",
+        "type_en": "Housing Conditions Survey",
+        "year_es": "Sep. 2022",
+        "year_en": "Sep. 2022",
         "authors": "Observatorio Villero (La Poderosa), Fundación Rosa Luxemburgo & El Gato y La Caja",
         "title_es": "Condiciones habitacionales y servicios públicos en barrios populares (2022)",
-        "title_en": "Housing Conditions and Public Services in slums/informal settlements (2022)",
+        "title_en": "Housing Conditions and Public Services in Informal Settlements (2022)",
         "description_es": (
             "Relevamiento en 1.222 viviendas de 23 barrios populares en 16 provincias sobre déficit de "
             "infraestructura de servicios públicos básicos, riesgo eléctrico, acceso al agua, recolección "
