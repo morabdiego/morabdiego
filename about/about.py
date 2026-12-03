@@ -8,7 +8,8 @@ app = rx.App(
     stylesheets=STYLESHEETS,
     style=GLOBAL_STYLE,  # type: ignore
     head_components=[
-        rx.el.link(rel="icon", type="image/svg+xml", href=asset_url("/favicon.svg")),
+        rx.el.link(rel="icon", type="image/png", sizes="32x32", href=asset_url("/favicon-32x32.png")),
+        rx.el.link(rel="icon", type="image/png", sizes="16x16", href=asset_url("/favicon-16x16.png")),
         rx.el.link(rel="icon", type="image/x-icon", href=asset_url("/favicon.ico")),
         rx.el.link(rel="shortcut icon", href=asset_url("/favicon.ico")),
     ],
