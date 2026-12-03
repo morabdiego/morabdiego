@@ -18,6 +18,8 @@ GMAIL_URL = f"mailto:{GMAIL_ADDRESS}"
 INSTAGRAM_URL = "https://www.instagram.com/morabdiego/"
 CV_PDF_ES_PATH = "/content/CV-ES.pdf"
 CV_PDF_EN_PATH = "/content/CV-EN.pdf"
+CV_PDF_ES_FILENAME = "CV-Diego-Mora-ES.pdf"
+CV_PDF_EN_FILENAME = "CV-Diego-Mora-EN.pdf"
 
 # Page Information
 AUTHOR = "Diego J. Mora Benitez"

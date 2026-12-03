@@ -10,6 +10,8 @@ from about.constants import (
     INSTAGRAM_URL,
     CV_PDF_ES_PATH,
     CV_PDF_EN_PATH,
+    CV_PDF_ES_FILENAME,
+    CV_PDF_EN_FILENAME,
     asset_url,
 )
 from about.state import t
@@ -49,6 +51,7 @@ def footer_social_link(label: str, url: str) -> rx.Component:
 
 def footer() -> rx.Component:
     cv_href = t(asset_url(CV_PDF_ES_PATH), asset_url(CV_PDF_EN_PATH))
+    cv_filename = t(CV_PDF_ES_FILENAME, CV_PDF_EN_FILENAME)
 
     return rx.el.footer(
         rx.box(
@@ -108,7 +111,7 @@ def footer() -> rx.Component:
                             },
                             _hover={"opacity": "0.92", "transform": "translateY(-2px)"},
                         ),
-                        rx.el.a(
+                        rx.el.A.create(
                             rx.hstack(
                                 rx.icon("download", size=17),
                                 rx.text(
@@ -122,8 +125,7 @@ def footer() -> rx.Component:
                                 align="center",
                             ),
                             href=cv_href,
-                            target="_blank",
-                            rel="noopener noreferrer",
+                            download=cv_filename,
                             style={
                                 "display": "inline-flex",
                                 "align_items": "center",

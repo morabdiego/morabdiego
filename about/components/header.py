@@ -5,6 +5,8 @@ from about.constants import (
     GMAIL_URL,
     CV_PDF_ES_PATH,
     CV_PDF_EN_PATH,
+    CV_PDF_ES_FILENAME,
+    CV_PDF_EN_FILENAME,
     LOCATION_ES,
     LOCATION_EN,
     asset_url,
@@ -21,9 +23,17 @@ def _cta_button(
     style: dict,
     hover: dict,
     external: bool = False,
+    download=None,
 ) -> rx.Component:
-    link_props = {"target": "_blank", "rel": "noopener noreferrer"} if external else {}
-    return rx.el.a(
+    link_props = {}
+    if download is not None:
+        link_props["download"] = download
+        anchor = rx.el.A.create
+    else:
+        if external:
+            link_props.update({"target": "_blank", "rel": "noopener noreferrer"})
+        anchor = rx.el.a
+    return anchor(
         rx.hstack(
             rx.icon(icon, size=17),
             rx.text(
@@ -186,6 +196,7 @@ def highlight_card(item: dict) -> rx.Component:
 
 def header() -> rx.Component:
     cv_href = t(asset_url(CV_PDF_ES_PATH), asset_url(CV_PDF_EN_PATH))
+    cv_filename = t(CV_PDF_ES_FILENAME, CV_PDF_EN_FILENAME)
     return rx.vstack(
         rx.flex(
             profile_card(),
@@ -267,7 +278,7 @@ def header() -> rx.Component:
                             "color": Color.BACKGROUND_DEEP.value,
                             "border_color": Color.ACCENT.value,
                         },
-                        external=True,
+                        download=cv_filename,
                     ),
                     _cta_button(
                         "briefcase",
