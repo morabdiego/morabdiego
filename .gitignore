@@ -8,3 +8,5 @@ __pycache__/
 .env
 frontend.zip
 dist/
+.idea/
+scripts/generate_cv.py
