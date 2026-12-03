@@ -1039,8 +1039,8 @@ def publications_section() -> rx.Component:
         ),
         _subheader_row(
             "package",
-            "Software Open-Source: Librerías PyPI y Agent Skills",
-            "Open-Source Software: PyPI Packages & Agent Skills",
+            "Software Open-Source: PyPI, MCP y Agent Skills",
+            "Open-Source Software: PyPI, MCP & Agent Skills",
             style={"marginTop": "3.25rem", "marginBottom": "1rem"},
         ),
         rx.grid(

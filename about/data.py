@@ -520,6 +520,26 @@ PYPI_PACKAGES = [
         "icon": "terminal",
     },
     {
+        "name": "ar-macro-mcp",
+        "registry": "PyPI · MCP",
+        "install_cmd": "uvx ar-macro-mcp",
+        "category_es": "Servidor MCP · BCRA + INDEC",
+        "category_en": "MCP Server · BCRA + INDEC",
+        "description_es": (
+            "Servidor Model Context Protocol (MCP) en Python para consultar datos macroeconómicos "
+            "y financieros oficiales de Argentina desde las APIs del BCRA v4.0 (vía pyBCRAdata) y "
+            "los 19 endpoints del INDEC (vía pyindec) directamente desde agentes IA."
+        ),
+        "description_en": (
+            "Python Model Context Protocol (MCP) server for querying official Argentine macroeconomic "
+            "and financial data from BCRA v4.0 APIs (via pyBCRAdata) and all 19 INDEC endpoints "
+            "(via pyindec) directly from AI agents."
+        ),
+        "registry_url": "https://pypi.org/project/ar-macro-mcp/",
+        "github_url": "https://github.com/morabdiego/ar-macro-mcp",
+        "icon": "server",
+    },
+    {
         "name": "xlsform-survey-architect",
         "registry": "skills.sh",
         "install_cmd": "npx skills add morabdiego/xlsform-survey-architect",
