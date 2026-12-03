@@ -8,6 +8,7 @@ from about.components.cv_sections import (
     publications_section,
 )
 from about.components.footer import footer
+from about.constants import asset_url
 from about.state import (
     is_spanish,
     mobile_menu_open,
@@ -21,6 +22,7 @@ from about.state import (
     route="/",
     title="Diego Mora (@morabdiego) | Economista · Analista de Datos y Política Fiscal",
     description="Portfolio y CV de Diego J. Mora Benitez — Economista (UBA) especializado en econometría aplicada, analítica fiscal e investigación socioeconómica.",
+    image=asset_url("/favicon.ico"),
 )
 def index() -> rx.Component:
     return rx.box(
